@@ -1,0 +1,65 @@
+{
+  "general": {
+    "next": "Next",
+    "prev": "Prev",
+    "moreInformation": "More information",
+    "menu": "Menu",
+    "search": "Search",
+    "notFound": "Page is not found",
+    "backTo": "Back to home",
+    "scroll": "Srcoll",
+    "moreAbout": "Read more about",
+    "event": "Event",
+    "webiner": "Webiner",
+    "news": "News",
+    "all": "All",
+    "searchTitle": "How can we help you?",
+    "searchPleaceholder": "Search...",
+    "services": "Services",
+    "sales": "Sales",
+    "sorry": {
+      "part1": "We're sorry, we couldn't find the page you were looking for.",
+      "part2": "Perhaps you made a typing mistake or are using an outdated bookmark? We recommend to return to the homepage or use our search function.",
+      "part3": "If you have any questions, please do not hesitate to contact us at:"
+    },
+    "url": {
+      "news": "news",
+      "event": "event",
+      "press": "press"
+    },
+    "events": {
+      "location": "Location",
+      "date": "Date",
+      "type": "Type",
+      "allEvents": "All events"
+    }
+  },
+  "footer": {
+    "text": "Powered by Prismic"
+  },
+  "header": {
+    "esc": "esc",
+    "help_title": "How can we help you?"
+  },
+  "search": {
+    "mainCategories": {
+      "all": "All",
+      "industry_sectors": "Industry Sectors",
+      "news": "News",
+      "career": "Career",
+      "products": "Technologies"
+    },
+    "nothingFound": "No results found.",
+    "searchText": "Search result",
+    "results": "Results"
+  },
+  "tooltip": {
+    "title": "Get in touch with us",
+    "help": "Do you need help?",
+    "description": "Our experts are available to assist you at any time."
+  },
+  "contact": {
+    "tel": "Tel.:",
+    "email": "E-mail:"
+  }
+}

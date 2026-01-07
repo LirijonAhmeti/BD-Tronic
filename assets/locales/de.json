@@ -1,0 +1,65 @@
+{
+  "general": {
+    "next": "Nächste",
+    "prev": "Vorherige",
+    "moreInformation": "Mehr Informationen",
+    "menu": "Menü",
+    "search": "Suche",
+    "notFound": "Seite wurde nicht gefunden",
+    "backTo": "Zurück zur Startseite",
+    "scroll": "scroll",
+    "moreAbout": "Lesen Sie mehr",
+    "event": "Veranstaltungen",
+    "webiner": "Webinare",
+    "news": "Aktuelles",
+    "all": "Alle (s)",
+    "searchTitle": "Wie können wir Ihnen helfen?",
+    "searchPleaceholder": "Suche…",
+    "services": "Services",
+    "sales": "Sales",
+    "sorry": {
+      "part1": "Es tut uns leid, wir konnten die gesuchte Seite nicht finden.",
+      "part2": "Vielleicht haben Sie sich vertippt oder nutzen ein veraltetes Lesezeichen? Wir empfehlen Ihnen zur Startseite zurückzukehren oder unsere Suche zu nutzen.",
+      "part3": "Bei Rückfragen stehen wir Ihnen gerne unter:"
+    },
+    "url": {
+      "news": "aktuelles",
+      "event": "veranstaltungen",
+      "press": "presse"
+    },
+    "events": {
+      "location": "Standorte",
+      "date": "Datum",
+      "type": "Typ",
+      "allEvents": "Alle Veranstaltungen"
+    }
+  },
+  "footer": {
+    "text": "Powered by Prismic DE"
+  },
+  "header": {
+    "esc": "esc",
+    "help_title": "Wie können wir Ihnen helfen?"
+  },
+  "search": {
+    "mainCategories": {
+      "all": "Alle",
+      "industry_sectors": "Branchen",
+      "news": "Aktuelles",
+      "career": "Karriere",
+      "products": "Technologien"
+    },
+    "nothingFound": "Keine Ergebnisse gefunden.",
+    "searchText": "Suchergebnisse",
+    "results": "Ergebnisse"
+  },
+  "tooltip": {
+    "title": "Get in touch with us",
+    "help": "Benötigen Sie Hilfe?",
+    "description": "Unsere Experten stehen Ihnen jederzeit zur Verfügung"
+  },
+  "contact": {
+    "tel": "Tel.:",
+    "email": "E-mail:"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "bdtronic",
+  "version": "0.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Nuxt, Auth0 and Prismic",
+  "author": "Ruess Group",
+  "scripts": {
+    "dev": "concurrently \"npm:nuxt:dev\" --names --prefix-colors green,magenta",
+    "nuxt:dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.0.15",
+    "@fontsource/libre-baskerville": "^5.0.8",
+    "@headlessui/vue": "^1.7.16",
+    "@nuxtjs/algolia": "^1.10.1",
+    "algoliasearch": "^4.22.0",
+    "flag-icons": "^6.11.1",
+    "nuxt-swiper": "^1.2.2",
+    "sass": "^1.69.5",
+    "serve": "^14.2.1",
+    "vue-i18n": "^9.8.0",
+    "vue-instantsearch": "^4.13.5",
+    "vuex": "^4.0.2"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "^1.0.0",
+    "@nuxt/eslint-config": "^0.2.0",
+    "@nuxtjs/i18n": "next",
+    "@nuxtjs/prismic": "^3.1.0",
+    "@nuxtjs/sitemap": "^5.1.0",
+    "@nuxtjs/tailwindcss": "^6.10.1",
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "concurrently": "^8.2.2",
+    "eslint": "^8.52.0",
+    "node-sass": "^9.0.0",
+    "nuxt": "^3.8.0",
+    "sass-loader": "^13.3.2"
+  }
+}

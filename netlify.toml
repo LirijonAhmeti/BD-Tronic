@@ -1,0 +1,3986 @@
+[[plugins]]
+package = "@netlify/plugin-sitemap"
+
+  [plugins.inputs]
+  prettyURLs = true
+  trailingSlash = true
+  changeFreq = "daily"
+  exclude = [
+    # By file Path
+    '/404/',
+    '/preview/',
+    '/de-de/',
+    '/de-de/materialaufbereitung/',
+    '/de-de/plasmaanlagen/',
+    '/de-de/heissnieten-anwendungsbereiche/',
+    '/en-en/plasma-machines/',
+    './404.html',
+    './preview.html',
+    './de-de.html',
+    './de-de/index.html',
+    './de-de/materialaufbereitung.html',
+    './de-de/plasmaanlagen.html',
+    './de-de/heissnieten-anwendungsbereiche.html',
+    './en-en/plasma-machines.html'
+  ]
+
+[[redirects]]
+  from = "https://www.bdtronic.de/*"
+  to = "https://bdtronic.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://bdtronic.cn"
+  to = "https://bdtronic.com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.bdtronic.cn"
+  to = "https://bdtronic.com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.bdtronic.de"
+  to = "https://bdtronic.com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://bdtronic.de/*"
+  to = "https://bdtronic.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://bdtronic.de"
+  to = "https://bdtronic.com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/"
+  to = "/en-en/"
+  status = 301
+  force = true
+  conditions = {Country = ["A1","A2","O1","AD","AE","AF","AG","AI","AL","AM","AO","AP","AQ","AR","AS","AU","AW","AX","AZ","BA","BB","BD","BE","BF","BG","BH","BI","BJ","BL","BM","BN","BO","BQ","BR","BS","BT","BV","BW","BY","BZ","CA","CC","CD","CF","CG","CI","CK","CL","CM","CN","CO","CR","CU","CV","CW","CX","CY","CZ","DJ","DK","DM","DO","DZ","EC","EE","EG","EH","ER","ES","ET","EU","FI","FJ","FK","FM","FO","FR","GA","GB","GD","GE","GF","GG","GH","GI","GL","GM","GN","GP","GQ","GR","GS","GT","GU","GW","GY","HK","HM","HN","HR","HT","HU","ID","IE","IL","IM","IN","IO","IQ","IR","IS","JE","JM","JO","JP","KE","KG","KH","KI","KM","KN","KP","KR","KW","KY","KZ","LA","LB","LC","LI","LK","LR","LS","LT","LU","LV","LY","MA","MC","MD","ME","MF","MG","MH","MK","ML","MM","MN","MO","MP","MQ","MR","MS","MT","MU","MV","MW","MX","MY","MZ","NA","NC","NE","NF","NG","NI","NL","NO","NP","NR","NU","NZ","OM","PA","PE","PF","PG","PH","PK","PL","PM","PN","PR","PS","PT","PW","PY","QA","RE","RO","RS","RU","RW","SA","SB","SC","SD","SE","SG","SH","SI","SJ","SK","SL","SM","SN","SO","SR","SS","ST","SV","SX","SY","SZ","TC","TD","TF","TG","TH","TJ","TK","TL","TM","TN","TO","TR","TT","TV","TW","TZ","UA","UG","UM","US","UY","UZ","VA","VC","VE","VG","VI","VN","VU","WF","WS","YE","YT","ZA","ZM","ZW"]}
+
+[[redirects]]
+  from = "/"
+  to = "/it-it/"
+  status = 301
+  force = true
+  conditions = {Country= ["IT"]}
+  
+[[redirects]]
+  from = "/de-de/"
+  to = "/"
+  status = 301
+  force = true
+
+ [[headers]]
+  for = "/404"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Robots-Tag = "noindex"
+
+ [[headers]]
+  for = "/404/"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/preview"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/preview/"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Robots-Tag = "noindex"
+# [[redirects]]
+#   from = "/en-en/plasma-machines/"
+#   to = "/en-en/plasma-technology/plasma-machines/"
+#   status = 301
+#   force = true
+ 
+[[redirects]] 
+ from = "/en-en/dispensing-autonomous-driving-adas/" 
+ to = "/en-en/dispensing-applications/dispensing-autonomous-driving-adas/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/our-region/" 
+ to = "/en-en/career/our-region/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/work-environment/" 
+ to = "/en-en/career/work-environment/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/semi-automatic/" 
+ to = "/en-en/dispensing-machines/semi-automatic/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/automotive-electronics/" 
+ to = "/en-en/automotive/automotive-electronics/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/presse/" 
+ to = "/de-de/aktuelles/presse/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/heissnieten-kunststoffe/" 
+ to = "/de-de/heissniettechnologie/heissnieten-kunststoffe/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/silikone/" 
+ to = "/de-de/dosiermedien/silikone/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/integration-plasma/" 
+ to = "/de-de/plasmaanlagen/integration-plasma/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/graduates/" 
+ to = "/en-en/career/graduates/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/team-spirit/" 
+ to = "/en-en/career/team-spirit/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/integration/" 
+ to = "/de-de/dosieranlagen/integration/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/dosieranlagen/" 
+ to = "/de-de/dosiertechnik/dosieranlagen/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/technology-center-heat-staking/" 
+ to = "/en-en/technology-center/technology-center-heat-staking/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/microdispensing/" 
+ to = "/en-en/dispensing-technology/microdispensing/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/impregnatio-nmachines-b8450-b8600/" 
+ to = "/en-en/impregnation-machine/impregnatio-nmachines-b8450-b8600/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/traeufeln/" 
+ to = "/de-de/impraegnierverfahren/traeufeln/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/semi-automatic-plasma-machines/" 
+ to = "/en-en/plasma-machines/semi-automatic-plasma-machines/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/waermeleitpasten/" 
+ to = "/de-de/dosiermedien/waermeleitpasten/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/elektromotoren/" 
+ to = "/de-de/anwendungsbereiche/elektromotoren/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/mikrodosieren-konfigurator/" 
+ to = "/de-de/mikrodosieren/mikrodosieren-konfigurator/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/dosierverfahren/" 
+ to = "/de-de/dosiertechnik/dosierverfahren/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/materialaufbereitung-hochviskos/" 
+ to = "/de-de/materialaufbereitung/materialaufbereitung-hochviskos/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/reparaturen-stoerungsbehebung/" 
+ to = "/de-de/service/reparaturen-stoerungsbehebung/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/bonding/" 
+ to = "/en-en/dispensing-methods/bonding/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/epoxy-resins/" 
+ to = "/en-en/dispensing-media/epoxy-resins/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/manual-workstations/" 
+ to = "/en-en/dispensing-machines/manual-workstations/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/berufserfahrene/" 
+ to = "/de-de/karriere/berufserfahrene/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/vakuumdosieranlagen/" 
+ to = "/de-de/dosieranlagen/vakuumdosieranlagen/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/about-us/" 
+ to = "/en-en/company/about-us/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/technology-center-dispensing-plasma/" 
+ to = "/en-en/technology-center/technology-center-dispensing-plasma/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/materialaufbereitung-niederviskos/" 
+ to = "/de-de/materialaufbereitung/materialaufbereitung-niederviskos/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/polyurethane/" 
+ to = "/de-de/dosiermedien/polyurethane/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/polyurethanes/" 
+ to = "/en-en/dispensing-media/polyurethanes/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/maintenance-inspection/" 
+ to = "/en-en/services/maintenance-inspection/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/handarbeitsplaetze/" 
+ to = "/de-de/dosieranlagen/handarbeitsplaetze/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/automobilelektronik/" 
+ to = "/de-de/automotive/automobilelektronik/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/team-spirit/" 
+ to = "/de-de/karriere/team-spirit/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/professionals/" 
+ to = "/en-en/career/professionals/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/medical-and-pharmaceutical/" 
+ to = "/en-en/industry-sectors/medical-and-pharmaceutical/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/dosiermedien-epoxidharze/" 
+ to = "/de-de/dosiermedien/dosiermedien-epoxidharze/" 
+ status = 301 
+ force = true 
+ 
+# [[redirects]] 
+#  from = "/de-de/plasmaanlagen/" 
+#  to = "/de-de/plasmatechnologie/plasmaanlagen/" 
+#  status = 301 
+#  force = true 
+ 
+[[redirects]] 
+ from = "/de-de/rolltauchen/" 
+ to = "/de-de/impraegnierverfahren/rolltauchen/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/impraegnieranlage-b87450-b8600/" 
+ to = "/de-de/impraegnieranlagen/impraegnieranlage-b87450-b8600/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/press/" 
+ to = "/en-en/news/press/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/halbautomatisch/" 
+ to = "/de-de/dosieranlagen/halbautomatisch/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/anwendungsbereiche/" 
+ to = "/de-de/impraegniertechnologie/anwendungsbereiche/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/microdispensing-pump/" 
+ to = "/en-en/microdispensing/microdispensing-pump/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/absolventen/" 
+ to = "/de-de/karriere/absolventen/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/unsere-region/" 
+ to = "/de-de/karriere/unsere-region/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/microdispensing-configurator/" 
+ to = "/en-en/microdispensing/microdispensing-configurator/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/dosieranwendungen/" 
+ to = "/de-de/dosiertechnik/dosieranwendungen/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/pupils-students/" 
+ to = "/en-en/career/pupils-students/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/technologiezentrum-impraegnieren/" 
+ to = "/de-de/technologiezentrum/technologiezentrum-impraegnieren/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/vollautomatisch-plasma/" 
+ to = "/de-de/plasmaanlagen/vollautomatisch-plasma/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/vollautomatisch/" 
+ to = "/de-de/dosieranlagen/vollautomatisch/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/unsere-arbeitswelt/" 
+ to = "/de-de/karriere/unsere-arbeitswelt/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/standorte/" 
+ to = "/de-de/unternehmen/standorte/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/kleben/" 
+ to = "/de-de/dosierverfahren/kleben/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/plasma-applications/" 
+ to = "/en-en/plasma-technology/plasma-applications/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/technologiezentrum-dosieren-plasma/" 
+ to = "/de-de/technologiezentrum/technologiezentrum-dosieren-plasma/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/plasma-integration-systems/" 
+ to = "/en-en/plasma-machines/plasma-integration-systems/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/cartridges/" 
+ to = "/en-en/dispensing-machines/cartridges/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/automotive/" 
+ to = "/en-en/industry-sectors/automotive/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/automotive/" 
+ to = "/de-de/branchen/automotive/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/integration/" 
+ to = "/en-en/dispensing-machines/integration/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/studium-bei-bdtronic/" 
+ to = "/de-de/karriere/studium-bei-bdtronic/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/adas/" 
+ to = "/de-de/automotive/adas/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/materialaufbereitung/" 
+ to = "/de-de/dosieranlagen/materialaufbereitung/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/jobfinder/" 
+ to = "/en-en/career/jobfinder/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/jobfinder/" 
+ to = "/de-de/karriere/jobfinder/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/material-preperation-low-viscosity/" 
+ to = "/en-en/dispensing-machines/material-preperation-low-viscosity/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/arbeiten-bei-bdtronic/" 
+ to = "/de-de/karriere/arbeiten-bei-bdtronic/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/mikrodosieren/" 
+ to = "/de-de/dosiertechnik/mikrodosieren/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/telecommunication-digitalization/" 
+ to = "/en-en/industry-sectors/telecommunication-digitalization/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/dichten/" 
+ to = "/de-de/dosierverfahren/dichten/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/elektronik-elektrotechnik/" 
+ to = "/de-de/branchen/elektronik-elektrotechnik/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/adas/" 
+ to = "/en-en/automotive/adas/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/medizintechnik-und-pharmaindustrie/" 
+ to = "/de-de/branchen/medizintechnik-und-pharmaindustrie/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/micro-dispensing/" 
+ to = "/en-en/microdispensing/micro-dispensing/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/mikrodosiergeraet/" 
+ to = "/de-de/mikrodosieren/mikrodosiergeraet/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/consumer-goods-home-appliances/" 
+ to = "/en-en/industry-sectors/consumer-goods-home-appliances/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/study-bdtronic/" 
+ to = "/en-en/career/study-bdtronic/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/thermal-conductive-pastes/" 
+ to = "/en-en/dispensing-methods/thermal-conductive-pastes/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/training-bdtronic/" 
+ to = "/en-en/career/training-bdtronic/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/working-at-bdtronic/" 
+ to = "/en-en/career/working-at-bdtronic/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/verbrauchsgueter-haushaltsgeraete/" 
+ to = "/de-de/branchen/verbrauchsgueter-haushaltsgeraete/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/warmeleitfahige-pasten/" 
+ to = "/de-de/dosierverfahren/warmeleitfahige-pasten/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/dosiermedien/" 
+ to = "/de-de/dosiertechnik/dosiermedien/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/dispensing-methods/" 
+ to = "/en-en/dispensing-technology/dispensing-methods/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/vacuum/" 
+ to = "/en-en/dispensing-machines/vacuum/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/sealing/" 
+ to = "/en-en/dispensing-methods/sealing/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/ueber-uns/" 
+ to = "/de-de/unternehmen/ueber-uns/" 
+ status = 301 
+ force = true 
+ 
+
+ 
+[[redirects]] 
+ from = "/de-de/halbautomatisch-plasma/" 
+ to = "/de-de/plasmaanlagen/halbautomatisch-plasma/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/events/" 
+ to = "/de-de/aktuelles/events/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/thermal-pastes/" 
+ to = "/en-en/dispensing-media/thermal-pastes/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/industrial-electronics/" 
+ to = "/en-en/industry-sectors/industrial-electronics/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/vp4-unit/" 
+ to = "/en-en/plasma-machines/vp4-unit/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/vp4-einheit/" 
+ to = "/de-de/plasmaanlagen/vp4-einheit/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/fully-automatic/" 
+ to = "/en-en/dispensing-machines/fully-automatic/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/material-preparation-high-viscosity/" 
+ to = "/en-en/dispensing-machines/material-preparation-high-viscosity/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/events/" 
+ to = "/en-en/news/events/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/wartung-inspektion/" 
+ to = "/de-de/service/wartung-inspektion/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/kartuschen/" 
+ to = "/de-de/materialaufbereitung/kartuschen/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/dosieranwendungen-fahrassistenzsysteme/" 
+ to = "/de-de/dosieranwendungen/dosieranwendungen-fahrassistenzsysteme/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/schueler-studierende/" 
+ to = "/de-de/karriere/schueler-studierende/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/technologiezentrum-heissnieten/" 
+ to = "/de-de/technologiezentrum/technologiezentrum-heissnieten/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/telekommunikation-digitalisierung/" 
+ to = "/de-de/branchen/telekommunikation-digitalisierung/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/umbauten-nachruestungen/" 
+ to = "/de-de/service/umbauten-nachruestungen/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/fully-automatic-plasma-machines/" 
+ to = "/en-en/plasma-machines/fully-automatic-plasma/" 
+ status = 301 
+ force = true 
+
+[[redirects]] 
+ from = "/en-en/plasma-machines/fully-automatic-plasma-machines/" 
+ to = "/en-en/plasma-machines/fully-automatic-plasma/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/plasma-anwendungsbereiche/" 
+ to = "/de-de/plasmatechnologie/plasma-anwendungsbereiche/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/locations/" 
+ to = "/en-en/company/locations/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/impraegnieranlage-b8700/" 
+ to = "/de-de/impraegnieranlagen/impraegnieranlage-b8700/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/impregnation-machine-b8700/" 
+ to = "/en-en/impregnation-machine/impregnation-machine-b8700/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/conversions-retrofits/" 
+ to = "/en-en/services/conversions-retrofits/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/repairs-troubleshooting/" 
+ to = "/en-en/services/repairs-troubleshooting/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/ersatzteile/" 
+ to = "/de-de/service/ersatzteile/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/silicones/" 
+ to = "/en-en/dispensing-media/silicones/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/ausbildung-bdtronic/" 
+ to = "/de-de/karriere/ausbildung-bdtronic/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/spare-parts/" 
+ to = "/en-en/services/spare-parts/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/technology-center-impregnation/" 
+ to = "/en-en/technology-center/technology-center-impregnation/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/elektromobilitaet/" 
+ to = "/de-de/automotive/elektromobilitaet/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/plasmaverfahren/" 
+ to = "/de-de/plasmatechnologie/plasmaverfahren/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/en-en/plasma-method/" 
+ to = "/en-en/plasma-technology/plasma-method/" 
+ status = 301 
+ force = true 
+ 
+[[redirects]] 
+ from = "/de-de/mikrodosierpumpe/" 
+ to = "/de-de/mikrodosieren/mikrodosierpumpe/" 
+ status = 301 
+ force = true 
+
+[[redirects]] 
+  from = "/en-en/fully-automatic-plasma-machine/" 
+  to = "/en-en/heat-staking-machines/fully-automatic-plasma-machine/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/study-mechatronics-koop/" 
+  to = "/en-en/career/study-mechatronics-koop/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/training-mechatronics/" 
+  to = "/de-de/karriere/ausbildung-mechatroniker/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/sensors-and-control-units/" 
+  to = "/en-en/heat-staking-applications/sensors-and-control-units/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/solar-industry-renewable-energy/" 
+  to = "/en-en/industry-sectors/solar-industry-renewable-energy/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/study-mechatronics-dual/" 
+  to = "/en-en/career/study-mechatronics-dual/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/study-mechatronics-robotics-koop/" 
+  to = "/en-en/career/study-mechatronics-robotics-koop/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/batteriemodule/" 
+  to = "/de-de/heissnieten-anwendungsbereiche/batteriemodule/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/solarindustrie-erneuerbare-energien/" 
+  to = "/de-de/branchen/solarindustrie-erneuerbare-energien/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/battery-module/" 
+  to = "/en-en/heat-staking-applications/battery-module/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/filterindustrie/" 
+  to = "/de-de/branchen/filterindustrie/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/defense/" 
+  to = "/en-en/industry-sectors/defense/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/training-technical-productdesigner/" 
+  to = "/en-en/career/training-technical-productdesigner/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/study-projectmanagement-dual/" 
+  to = "/en-en/career/study-projectmanagement-dual/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/impraegnierverfahren/" 
+  to = "/de-de/impraegniertechnologie/impraegnierverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/hot-stamp/" 
+  to = "/de-de/heissnietverfahren/hot-stamp/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/industriebeleuchtung-beleuchtungstechnik/" 
+  to = "/de-de/branchen/industriebeleuchtung-beleuchtungstechnik/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/jobfinder-technischer-redakteur/" 
+  to = "/de-de/karriere/jobfinder-technischer-redakteur/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/e-motor-heatstaking/" 
+  to = "/en-en/heat-staking-applications/e-motor-heatstaking/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/hot-stamp/" 
+  to = "/de-de/heissnietverfahren/hot-stamp/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/sample-production/" 
+  to = "/en-en/heat-staking-machines/sample-production/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/jobfinder-area-sales/" 
+  to = "/de-de/karriere/jobfinder-area-sales/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/training-industrialmechanic/" 
+  to = "/en-en/career/training-industrialmechanic/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/hot-jet/" 
+  to = "/de-de/heissnietverfahren/hot-jet/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/hot-air/" 
+  to = "/de-de/heissnietverfahren/hot-air/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/impraegnieranlage-b8300/" 
+  to = "/de-de/impraegnieranlagen/impraegnieranlage-b8300/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/jobfinder-technical-editor/" 
+  to = "/en-en/career/jobfinder-technical-editor/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/impraegnierharze/" 
+  to = "/de-de/impraegniertechnologie/impraegnierharze/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/hot-air/" 
+  to = "/de-de/heissnietverfahren/hot-air/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/filtration/" 
+  to = "/en-en/industry-sectors/filtration/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/study-enigineering-dual/" 
+  to = "/en-en/career/study-enigineering-dual/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/study-productmanagement-dual/" 
+  to = "/en-en/career/study-productmanagement-dual/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/dispensing-machines/" 
+  to = "/en-en/dispensing-technology/dispensing-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/hot-jet/" 
+  to = "/de-de/heissnietverfahren/hot-jet/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/impregnation-machine-b8300/" 
+  to = "/en-en/impregnation-machines/impregnation-machine-b8300/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/vollautomatisch-heissnieten/" 
+  to = "/de-de/heissnietanlagen/vollautomatisch-heissnieten/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/sicherheitsindustrie-verteidigungsindustrie/" 
+  to = "/de-de/branchen/sicherheitsindustrie-verteidigungsindustrie/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/study-computer-science-dual/" 
+  to = "/en-en/career/study-computer-science-dual/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/jobfinder-key-account/" 
+  to = "/de-de/karriere/jobfinder-key-account/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/musterfertigung/" 
+  to = "/de-de/heissnietanlagen/musterfertigung/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/statorwicklung/" 
+  to = "/de-de/anwendungsbereiche/statorwicklung/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/lighting/" 
+  to = "/en-en/industry-sectors/lighting/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/statorbeschichtung/" 
+  to = "/de-de/anwendungsbereiche/statorbeschichtung/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/stator-winding/" 
+  to = "/en-en/impregnation-applications/stator-winding/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/impregnation-applications/" 
+  to = "/en-en/impregnation-technology/impregnation-applications/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/battery-control-unit/" 
+  to = "/en-en/heat-staking-applications/battery-control-unit/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/elektromotor-heissnieten/" 
+  to = "/de-de/heissnieten-anwendungsbereiche/elektromotor-heissnieten/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/electromobility/" 
+  to = "/de-de/automotive/elektromobilitaet/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/statorcoating/" 
+  to = "/en-en/impregnation-applications/statorcoating/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/halbautomatisch-heissnieten/" 
+  to = "/de-de/heissnietanlagen/halbautomatisch-heissnieten/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/jobfinder-key-account/" 
+  to = "/de-de/karriere/jobfinder-key-account/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/impregnation-machine-b8450-b8600/" 
+  to = "/en-en/impregnation-machines/impregnation-machine-b8450-b8600/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/micro-dispensing-device/" 
+  to = "/en-en/microdispensing/micro-dispensing-device/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/integration-heissnieten/" 
+  to = "/de-de/heissnietanlagen/integration-heissnieten/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/training-electronics/" 
+  to = "/en-en/career/training-electronics/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/heissnieten-anwendungsbereiche/" 
+  to = "/de-de/heissniettechnologie/heissnieten-anwendungsbereiche/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/heissnietverfahren/" 
+  to = "/de-de/heissniettechnologie/heissnietverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/dispensing-applications/" 
+  to = "/en-en/dispensing-technology/dispensing-applications/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/studiy-sales-management-dual/" 
+  to = "/en-en/career/studiy-sales-management-dual/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/jobfinder-area-sales/" 
+  to = "/de-de/karriere/jobfinder-area-sales/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/semi-automatic-heat-staking-machines/" 
+  to = "/en-en/heat-staking-machines/semi-automatic-heat-staking-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/students/" 
+  to = "/en-en/career/students/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/sensoren-und-steuereinheiten/" 
+  to = "/de-de/heissnieten-anwendungsbereiche/sensoren-und-steuereinheiten/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/integration-heat-staking/" 
+  to = "/en-en/heat-staking-machines/integration-heat-staking/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/electric-motors/" 
+  to = "/en-en/impregnation-applications/electric-motors/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/steuergeraete/" 
+  to = "/de-de/heissnieten-anwendungsbereiche/steuergeraete/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/training-industrial-clerk/" 
+  to = "/en-en/career/training-industrial-clerk/" 
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/en-en/hot-stamp/" 
+  to = "/en-en/heat-staking-methods/hot-stamp/" 
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/aeb/" 
+  to = "/de-de/allgemeine-einkaufsbedingungen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/agb/" 
+  to = "/de-de/allgemeine-geschaeftsbedingungen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/" 
+  to = "/de-de/aktuelles/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/newsletter/" 
+  to = "/de-de/newsletter/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/datenschutz/" 
+  to = "/de-de/datenschutzerklaerung/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dienstleistungen/after-sales-service/" 
+  to = "/de-de/service/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dienstleistungen/musterfertigung/" 
+  to = "/de-de/technologiezentrum/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dienstleistungen/projektmanagement/" 
+  to = "/de-de/service/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dienstleistungen/schulung-seminar/" 
+  to = "/de-de/aktuelles/events/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dienstleistungen/technikum/" 
+  to = "/de-de/technologiezentrum/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/" 
+  to = "/de-de/dosiertechnik/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/anwendungsbereiche/" 
+  to = "/de-de/dosiertechnik/dosieranwendungen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosieranlagen/" 
+  to = "/de-de/dosiertechnik/dosieranlagen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosierverfahren/" 
+  to = "/de-de/dosiertechnik/dosierverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosieranlagen/dosierpumpen/" 
+  to = "/de-de/dosierverfahren/dosierpumpen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/anwendungsbereiche/mikrodosieren/" 
+  to = "/de-de/dosiertechnik/mikrodosieren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosierverfahren/mischen/" 
+  to = "/de-de/dosierverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosierverfahren/prozesskontrolle/" 
+  to = "/de-de/dosieranlagen/prozesskontrolle/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosieranlagen/materialaufbereitungen/" 
+  to = "/de-de/dosieranlagen/materialaufbereitung/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/haftungsausschluss/" 
+  to = "/de-de/haftungsausschluss/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/" 
+  to = "/de-de/heissniettechnologie/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/anwendungsbereiche/" 
+  to = "/de-de/heissnieten-anwendungsbereiche/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/heissnietverfahren/" 
+  to = "/de-de/heissnietverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/heissnietverfahren/bhs-hot-air/" 
+  to = "/de-de/heissnietverfahren/hot-air/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/heissnietverfahren/bhs-hot-jet/" 
+  to = "/de-de/heissnietverfahren/hot-jet/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/heissnietverfahren/bhs-hot-stamp/" 
+  to = "/de-de/heissnietverfahren/hot-stamp/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/heissnietverfahren/prozesskontrolle/" 
+  to = "/de-de/heissnietanlagen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/heissnietanlagen/" 
+  to = "/de-de/heissnietanlagen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/" 
+  to = "/de-de/impraegniertechnologie/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/anwendungsbereiche/" 
+  to = "/de-de/impraegniertechnologie/anwendungsbereiche/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/impraegnierverfahren/" 
+  to = "/de-de/impraegnierverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/impraegnieranlagen/bauteiltransport/" 
+  to = "/de-de/impraegniertechnologie/impraegnieranlagen/" 
+  status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/impraegnierverfahren/prozesskontrolle/" 
+  to = "/de-de/impraegniertechnologie/impraegnieranlagen/" 
+  status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/impraegnieranlagen/temperaturmanagement/" 
+  to = "/de-de/impraegniertechnologie/impraegnieranlagen/" 
+  status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/impraegnieranlagen/" 
+  to = "/de-de/impraegniertechnologie/impraegnieranlagen/" 
+  status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/impressum/" 
+  to = "/de-de/impressum/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/karriere/karriere-bei-bdtronic/" 
+  to = "/de-de/karriere/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/karriere/ausbildung/" 
+  to = "/de-de/karriere/schueler-studierende/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/karriere/duales-studium/" 
+  to = "/de-de/karriere/studium-bei-bdtronic/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/karriere/kooperatives-studium/" 
+  to = "/de-de/karriere/studium-bei-bdtronic/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/karriere/praktikum/" 
+  to = "/de-de/karriere/schueler-studierende/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/karriere/stellenangebote/" 
+  to = "/de-de/karriere/jobfinder/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/kontakt/" 
+  to = "/de-de/kontakt/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/kontakt/kontaktformular/" 
+  to = "/de-de/kontakt/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/aktuelles/veranstaltungen/" 
+  to = "/de-de/aktuelles/events/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/" 
+  to = "/de-de/plasmatechnologie/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/anwendungsbereiche/" 
+  to = "/de-de/plasmatechnologie/plasma-anwendungsbereiche/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasmaverfahren/" 
+  to = "/de-de/plasmatechnologie/plasmaverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasmaverfahren/atmosphaerendruckplasma/" 
+  to = "/de-de/plasmatechnologie/plasmaverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasmaverfahren/niederdruckplasma/" 
+  to = "/de-de/plasmatechnologie/plasmaverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasmaverfahren/prozesskontrolle/" 
+  to = "/de-de/plasmatechnologie/plasmaverfahren/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasmaanlagen/" 
+  to = "/de-de/plasmatechnologie/plasmaanlagen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/sitemap/" 
+  to = "/de-de/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/suche/" 
+  to = "/de-de/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/unternehmen/downloads/" 
+  to = "/de-de/unternehmen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/unternehmen/maerkte/" 
+  to = "/de-de/branchen/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/unternehmen/meilensteine/" 
+  to = "/de-de/unternehmen/ueber-uns/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/unternehmen/portraet/" 
+  to = "/de-de/unternehmen/" 
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/career/career-at-bdtronic/" 
+  to = "/en-en/career/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/career/jobs/" 
+  to = "/en-en/career/jobfinder/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/company/downloads/" 
+  to = "/en-en/company/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/company/history/" 
+  to = "/en-en/company/about-us/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/company/markets/" 
+  to = "/en-en/industry-sectors/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/company/philosophy/" 
+  to = "/en-en/company/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/contact/" 
+  to = "/en-en/contact/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/contact/contact-form/" 
+  to = "/en-en/contact/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/disclaimer/" 
+  to = "/en-en/disclaimer/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/" 
+  to = "/en-en/dispensing-technology/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/applications/" 
+  to = "/en-en/dispensing-technology/dispensing-applications/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/dispensing-machines/dispensing-pumps/" 
+  to = "/en-en/dispensing-machines/dispensing-pumps/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/applications/micro-dispensing/" 
+  to = "/en-en/dispensing-technology/microdispensing/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/dispensing-methods/mixing/" 
+  to = "/en-en/dispensing-technology/dispensing-methods/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/dispensing-methods/process-control/" 
+  to = "/en-en/dispensing-machines/process-control/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/dispensing-machines/material-preparation-system/" 
+  to = "/en-en/material-preparation/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/dispensing-machines/" 
+  to = "/en-en/dispensing-technology/dispensing-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/general-terms-and-conditions-of-sales-and-delivery/" 
+  to = "/en-en/terms-and-conditions-of-sales-and-delivery/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/" 
+  to = "/en-en/heat-staking-technology/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/applications/" 
+  to = "/en-en/heat-staking-applications/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/hot-riveting-methods/" 
+  to = "/en-en/heat-staking-methods/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/hot-riveting-methods/bhs-hot-air/" 
+  to = "/en-en/heat-staking-methods/hot-air/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/hot-riveting-methods/bhs-hot-jet/" 
+  to = "/en-en/heat-staking-methods/hot-jet/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/hot-riveting-methods/bhs-hot-stamp/" 
+  to = "/en-en/heat-staking-methods/hot-stamp/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/hot-riveting-methods/process-control/" 
+  to = "/en-en/heat-staking-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/heat-staking-machines/" 
+  to = "/en-en/heat-staking-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/" 
+  to = "/en-en/impregnation-technology/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/applications/" 
+  to = "/en-en/impregnation-technology/impregnation-applications/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/impregnation-methods/" 
+  to = "/en-en/impregnation-process/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/impregnation-machines/component-transportation/" 
+  to = "/en-en/impregnation-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/impregnation-methods/process-control/" 
+  to = "/en-en/impregnation-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/impregnation-machines/temperature-management/" 
+  to = "/en-en/impregnation-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/impregnation-machines/" 
+  to = "/en-en/impregnation-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/imprint/" 
+  to = "/en-en/imprint/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/news/events/" 
+  to = "/en-en/news/events/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/" 
+  to = "/en-en/news/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/newsletter/" 
+  to = "/en-en/newsletter/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/applications/" 
+  to = "/en-en/plasma-technology/plasma-applications/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasma-methods/" 
+  to = "/en-en/plasma-technology/plasma-method/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasma-methods/atmospheric-pressure-plasma/" 
+  to = "/en-en/plasma-technology/plasma-method/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasma-methods/low-pressure-plasma/" 
+  to = "/en-en/plasma-technology/plasma-method/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasma-methods/process-control/" 
+  to = "/en-en/plasma-technology/plasma-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasma-machines/" 
+  to = "/en-en/plasma-technology/plasma-machines/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/privacy-policy/" 
+  to = "/en-en/privacy-policy/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/search/" 
+  to = "/en-en/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/service/project-management/" 
+  to = "/en-en/services/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/service/after-sales-service/" 
+  to = "/en-en/services/" 
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/service/" 
+  to = "/en-en/services/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/service/application-technology-center/" 
+  to = "/en-en/technology-center/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/service/project-management/" 
+  to = "/en-en/services/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/service/sampling/" 
+  to = "/en-en/technology-center/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/service/workshops-trainings/" 
+  to = "/en-en/news/events/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/terms-and-conditions-of-purchase/" 
+  to = "/en-en/terms-and-conditions-of-purchase/" 
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/search/" 
+  to = "/en-en/" 
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/impraegniertechnologie/anwendungsbereiche/"
+  to = "/de-de/impraegniertechnologie/impraegnieren-anwendungsbereiche/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/anwendungsbereiche/elektromotoren/"
+  to = "/de-de/impraegnieren-anwendungsbereiche/elektromotoren/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/anwendungsbereiche/statorwicklung/"
+  to = "/de-de/impraegnieren-anwendungsbereiche/statorwicklung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/impregnation-applications/statorcoating/"
+  to = "/en-en/impregnation-applications/stator-coating/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/anwendungsbereiche/statorbeschichtung/"
+  to = "/de-de/impraegnieren-anwendungsbereiche/statorbeschichtung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/heat-staking-applications/"
+  to = "/en-en/heat-staking-technology/heat-staking-applications/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/dosiermedien/dosiermedien-epoxidharze/"
+  to = "/de-de/dosiermedien/epoxidharze/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/dosierverfahren/warmeleitfahige-pasten/"
+  to = "/de-de/dosierverfahren/waermeleitfaehige-pasten/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/dispensing-machines/dispensing-pumps/"
+  to = "/en-en/dispensing-methods/dispensing-pumps/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/plasma-technology/plasma-method/"
+  to = "/en-en/plasma-technology/plasma-methods/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/material-preparation/"
+  to = "/en-en/dispensing-machines/material-preparation/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/impregnation-machines/"
+  to = "/en-en/impregnation-technology/impregnation-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/impraegnieranlagen/"
+  to = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/plasma-machines/"
+  to = "/en-en/plasma-technology/plasma-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/plasmaanlagen/"
+  to = "/de-de/plasmatechnologie/plasmaanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/heat-staking-machines/"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/heissnietanlagen/"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/aktuelles/events/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/impregnation/impregnation-methods/"
+  to = "/en-en/impregnation-process/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasma-machines/"
+  to = "/en-en/plasma-technology/plasma-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/id/308/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/id/284/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/id/257/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/process-competence/atmospheric-pressure-plasma/"
+  to = "/en-en/plasma-technology/plasma-methods/"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/plasma/process-competence/"
+  to = "/en-en/plasma-technology/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/standard-machines/"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/newsletter/"
+  to = "/en-en/news"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/news/events/"
+  to = "/en-en/news/events/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/preview/"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/plasma-technology/plasma-method/"
+  to = "/en-en/plasma-technology/plasma-methods/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/karriere/technischer-produktdesigner/"
+  to = "/en-en/career/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/en-en/career/jobfinder-project-engineer-us/"
+  to = "/en-en/career/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/200406_en_Customer_information.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B1000_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-materialaufbereitungssysteme/en_DPS_machine_flyer.pdf"
+  to = "/en-en/dispensing-machines/material-preparation/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-materialaufbereitungssysteme/en_MPS_machine_flyer.pdf"
+  to = "/en-en/dispensing-machines/material-preparation/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_B7210_bhs_machine_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/id/228/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/200623_en_Pressrelease_powder_coating.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/en_Press_Release_bdtronic_acquires_RCM_180119.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/20180514_en_electric_and_hybrid_expo_Hannover.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-materialaufbereitungssysteme/en_mini-MPS_machine_flyer.pdf"
+  to = "/en-en/dispensing-machines/material-preparation/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/DSGVO/transparency-information-obligations-eu-gdpr.pdf"
+  to = "/en-en/privacy-policy/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/com/project_engineer.pdf"
+  to = "/en-en/career/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_B7100_bhs_machine_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/191105_en_Pressrelease_bdtronic_productronica_2019.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5200-V_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/190430_en_Pressrelease_MAX_management_board.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_bhs_hot_jet_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_B7207_bhs_machine_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/company/history"
+  to = "/en-en/company/about-us/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/180410_PI_impregnation_machine_B8300_en.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_b7812_bhs_machine_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5080_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/201012_en_Pressrelease_bdtronic_order_impregnation_machine.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/20180702_en_bdtronic_CWIEME_global_award.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/190710_en_Press_release_bdtronic_expansion_Germany.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/210414_en_Pressrelease_bdtronic_introduces_speedUP_speed_dependent_dispensing_technology.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_b7712_bhs_machine_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/190801_en_Pressrelease_bdtronic_Bondexpo_2019.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5300-V_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/200605_en_Pressrelease_fiscal_package.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/flyer-software-2020.pdf"
+  to = "/en-en/career/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/200514_en_pressrelease_bdtronic_supplies_Philips_medical_devices.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/181002_en_Pressrelease_bdtronic_Bondexpo_2018.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_table_top_bhs_machine_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5800_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/career/details/"
+  to = "/en-en/career/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/process-competence/"
+  to = "/en-en/impregnation-technology/impregnation-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/npag/5/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5600_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/id/212/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/plasma/enVP4flyer.pdf"
+  to = "/en-en/plasma-machines/vp4-unit/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/transparency-information-obligations-applicants.pdf"
+  to = "/en-en/privacy-policy/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/npag/8/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5090_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasma-technology/"
+  to = "/en-en/plasma-technology/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/impraegnieren/en_impregnation_machine_overview.pdf"
+  to = "/en-en/impregnation-technology/impregnation-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/191023_en_Pressrelease_bdtronic_wins_major_order_from_Audi.pdf"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-materialaufbereitungssysteme/en_PPS_machine_flyer.pdf"
+  to = "/en-en/dispensing-machines/material-preparation-high-viscosity/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/hot-riveting/process-competence/"
+  to = "/en-en/heat-staking-technology/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/id/67/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/competences-process/"
+  to = "/en-en/impregnation-technology/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/dispensing-technology/"
+  to = "/en-en/dispensing-technology/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/downloads/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5200_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5600_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/impregnation-technology/?k4l0nk&cHash=04be45a082d2282219caaafbd9efd490"
+  to = "/en-en/impregnation-technology"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/en_B5200_machine_flyer.pdf"
+  to = "/en-en/dispensing-technology/dispensing-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impregnation/impregnation-technology/impregnation-methods/"
+  to = "/en-en/impregnation-technology/impregnation-methods/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_B1000_BHS_machine_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasma-technology/?fmd5=6AA37B9112E8D138E93595D71181F833&pcode=8Dy64eYniaWi3N4aUE0P763zBDQ51nMD&v=2"
+  to = "/en-en/plasma-technology/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/en_BHS_hot_stamp_flyer.pdf"
+  to = "/en-en/heat-staking-technology/heat-staking-machines/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/dispensing-technology/?_ga=1.116334278.1738168550.1462360330"
+  to = "/en-en/dispensing-technology/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/process-competence/?_ga=1.116334278.1738168550.1462360330"
+  to = "/en-en/dispensing-machines/process-control/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dispensing/dispensing-technology/micro-dispensing/"
+  to = "/en-en/dispensing-technology/microdispensing/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/ de-de / page / data protection declaration /"
+  to = "/en-en/privacy-policy/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/id/225/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/news/news/details/id/115/"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/company/news/details/id/67"
+  to = "/en-en/news/"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/aktuelles/events/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/newsletter/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/prozesskompetenz"
+  to = "/de-de/heissniettechnologie/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosiertechnik/"
+  to = "/de-de/dosiertechnik/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/prozesskompetenz/"
+  to = "/de-de/heissniettechnologie/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/284/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/260/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/313/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/plasmatechnologie/plasmaanlagen/"
+#   to = "/de-de/plasmatechnologie/plasmaanlagen/"
+#   status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/270/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+#   to = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+#   status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/pulverbeschichtung/"
+  to = "/de-de/impraegnieren-anwendungsbereiche/statorbeschichtung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/307/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Applikationstechniker.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/Zertifikat_BEST_OF_2014.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B5200-V_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/keyaccountmanager.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/200623_de_Presseartikel_Pulverbeschichten.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/plasma/plasmatechnologie/"
+  to = "/de-de/plasmatechnologie"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/zertifikat-iso-9001-2015-2022.pdf"
+  to = "/de-de/unternehmen/ueber-uns/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/de_B7207_BHS_machine_flyer.pdf"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Ausbildung/Ausbildungsbroschuere.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Applikationsingenieur.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/de_B7100_bhs_machine_flyer.pdf"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/20190515_de_CWIEME_Berlin.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Studium_dual/DualesStudium-Mechatronik-mehrseitig.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/190430_de_Presseinfo_MAX_Management_Board.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/de_table_top_bhs_machine_flyer.pdf"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Studium_dual/DualesStudium-Maschinenbau-mehrseitig.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Studium_kooperativ/kooperatives-studium-wirtschaftsingenieur-industriekaufmann.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/200406_de_Infoschreiben_Kunden.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/201012_de_Presseinfo_bdtronic_erhaelt_Grossauftrag_im_Bereich_Impraegnieren.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/181002_de_Presseinfo_bdtronic_Bondexpo_2018.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/200514_de_Presseinfo_bdtronic_beliefert_Medizingeraetesparte_von_Philips.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/areasalesmanagerDACH.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/181211_de_Presseinfo_bdtronic_ehrt_langjaehrige_Mitarbeiter.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/news/veranstaltungen/Dosiertechnik-Seminar-Anmeldung_April-2019.pdf"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/de_Pressemitteilung_bdtronic_uebernimmt_RCM_180119.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/191105_de_Presseinfo_bdtronic_productronica_2019.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/downloads/FB.0.1-800_Reach_20160108.pdf"
+  to = "/de-de/unternehmen/ueber-uns/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/certificate-iso-9001-2015-2022.pdf"
+  to = "/de-de/unternehmen/ueber-uns/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/de_B7210_bhs_machine_flyer.pdf"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/190430_de_Presseinfo_Verabschiedung_Rentner.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-materialaufbereitungssysteme/de_MPS_machine_flyer.pdf"
+  to = "/de-de/dosieranlagen/materialaufbereitung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B1000_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/npag/1/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/de_B7712_bhs_machine_flyer.pdf"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/191223_de_Presseinfo_bdtronic_ehrt_langjaehrige_Mitarbeiter.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Ausbildung/IndustriekaufmannMitZusatzqualifikation.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Senior_Projektleiter.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B5800_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Studium_kooperativ/kooperatives-studium-elektrotechnik-mechatroniker.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Quality_Manager_-_mehrseitig_web.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Ausbildung/ElektronikerFuerBetriebstechnik.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/elektrokonstrukteur.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Studium_dual/duales-studium-angewandte_informatik.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/210126_de_Presseinfo_bdtronic_Nadelverklebung.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/181016_de_Presseinfo_bdtronic_Fakuma_2018.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/DSGVO/transparenz-informationspflichten-eu-ds-gvo.pdf"
+  to = "/de-de/datenschutzerklaerung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Ausbildung/TechnischerProduktdesigner.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/de_bhs_hot_jet_flyer.pdf"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/190412pro_Magazin-04-april-bdtronic-final.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Studium_kooperativ/kooperatives-studium-electrical-systems-engineering-mechatroniker.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/200605_de_Presseinfo_bdtronic_begruesst_Konjunkturpaket.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/180416_de_Azubis_besichtigen_Werk_von_Ziehl-Abegg.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Chief_Operating_Officer.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/20180514_de_electric_and_hybrid_expo_Hannover.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/unternehmen/?userid=7565&v=2&cHash=2d1edb64405b92b15b00f9d844b6dfe3"
+  to = "/de-de/unternehmen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/210414_de_Presseinfo_bdtronic_fuehrt_speedUP_geschwindigkeitsabhaengiges_Dosieren_ein.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/downloads/de_mini-dis_control.pdf"
+  to = "/de-de/mikrodosieren/mikrodosiergeraet/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-materialaufbereitungssysteme/de_DPS_machine_flyer.pdf"
+  to = "/de-de/dosieranlagen/materialaufbereitung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/transparenz-informationspflichten-bewerber.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Roboterprogrammierer.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/System-Netzwerkadministrator.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Ausbildung/Industriemechaniker.pdf"
+  to = "/de-de/karriere/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/aktuelles/events/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/heissnietverfahren/hot-air/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/dosiertechnik/dosieranwendungen/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/karriere/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/branchen/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/karriere/studium-bei-bdtronic/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/karriere/schueler-studierende/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/heissniettechnologie/heissnietverfahren/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/287/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/plasmatechnologie/plasmaverfahren/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+#   to = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+#   status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/311/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+#   to = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+#   status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/293/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/294/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/plasmatechnologie/plasmaverfahren/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/service/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/heissniettechnologie/heissnieten-anwendungsbereiche/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/impressum/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/dosierverfahren/dosierpumpen/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/dosieranlagen/materialaufbereitung/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/technologiezentrum/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/unternehmen/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/impraegniertechnologie/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/heissnietanlagen/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/dosiertechnik/dosieranlagen/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+# [[redirects]] 
+#   from = "/de-de/dosiertechnik/"
+#   to = "/"
+#   status = 301 
+#   force = true 
+ 
+[[redirects]] 
+  from = "https://download.bdtronic.de/fahrenheit/index.php"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=74&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=48&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=42&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=18&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=37&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/?id=63"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=63&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=27&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=23&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=41&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/?id=41"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=67&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=45&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=15&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/?id=62"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=44&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=62&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=149&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/?id=67"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=40&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=158&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=49&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=25&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=76&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=71&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "https://mail.bdtronic.de/owa/auth/logon.aspx?url=https%3A%2F%2Fmail.bdtronic.de%2Fowa%2F&reason=0"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "https://mail.bdtronic.de/owa/auth/logon.aspx?url=https%3A%2F%2Fmail.bdtronic.de%2Fowa%2F&reason=0"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=28&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/unternehmen/veranstaltungen2/termin/2019/09/18/event/ical/e-mobility-days/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/?id=42"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/?id=36"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=184&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=64&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/aktuelles/veranstaltungen/termin/2021/04/20/event/ical/webinar-charged-virtual-conference-on-ev-engineering/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/img/news/veranstaltungen/Anmeldeformular_Workshop_Plasma_Kleben_Juli_2014.pdf"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=36&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/?id=93"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=46&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=24&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=68&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=89&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/aktuelles/veranstaltungen/termin/2020/12/09/event/ical/matdispens/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/aktuelles/veranstaltungen/termin/2020/12/03/event/ical/bc4bc93054dd9ad6e50051214401552a/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/aktuelles/veranstaltungen/termin/2020/12/08/event/ical/edpc-20/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=9&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=72&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/unternehmen/veranstaltungen2/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/unternehmen/veranstaltungen2/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=73&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=66&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=16&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/unternehmen/veranstaltungen2/termin/2014/10/14/event/ical/fakuma-1/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/unternehmen/veranstaltungen2"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/unternehmen/veranstaltungen2/termin/2016/02/25/event/ical/kunststoffseminar_2016/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/unternehmen/veranstaltungen2/termin/2018/11/22/event/ical/dosiertechnik-fuer-maschinenanwender-5/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/de-de/newsletter/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/nc/unternehmen/veranstaltungen2/termin/2016/02/25/event/ical/kunststoffseminar_2016/"
+  to = "/de-de/aktuelles/veranstaltungen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/180410_PI_Impraegnieranlage_B8300_de.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/20201208_de_Presseinfo_bdtronic_ehrt_langjaehrige_Mitarbeiter.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/de_B7812_bhs_machine_flyer.pdf"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/aktuelles/news/details/id/282/"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/Hans_Abschied_20140409.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B5200_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/impraegniertechnologie/impraegnierverfahren/"
+  to = "/de-de/impraegniertechnologie/impraegnierverfahren/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/heissnieten/prozesskompetenz/"
+  to = "/de-de/heissniettechnologie/heissnietanlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosieranlage-dosiersysteme/"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/personalleiter.pdf"
+  to = "/de-de/karriere/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/impraegniertechnologie/"
+  to = "/de-de/impraegniertechnologie/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/190710_de_Presseinfo_bdtronic_Erweiterung_Weikersheim.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Softwareentwickler_Entwicklung.pdf"
+  to = "/de-de/karriere/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Studium_kooperativ/kooperatives-studium-maschinenbau-industriemechaniker.pdf"
+  to = "/de-de/karriere/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Softwareentwickler_Entwicklung.pdf"
+  to = "/de-de/karriere/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/Technischer_Redakteur.pdf"
+  to = "/de-de/karriere/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B5080_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/transparency-information-obligations-applicants.pdf"
+  to = "/de-de/datenschutzerklaerung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/bdtronic-image-brochure.pdf"
+  to = "/de-de/unternehmen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/20180702_de_bdtronic_CWIEME_global_award.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/Jobboerse/softwareentwickler.pdf"
+  to = "/de-de/karriere/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/plasma/deVP4flyer.pdf"
+  to = "/de-de/plasmaanlagen/vp4-einheit/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosiertechnik/mikrodosieren/"
+  to = "/de-de/dosiertechnik/mikrodosieren/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B5090_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B5300-V_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/heissnieten/standard-heissnietmaschinen/de_bhs_hot_stamp_flyer.pdf"
+  to = "/de-de/heissnietverfahren/hot-stamp/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B5600_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/Presse/20191023_de_Presseinfo_bdtronic_erhaelt_Grossauftauftrag_von_Audi.pdf"
+  to = "/de-de/aktuelles/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/impraegnieren/de_impregnation_machine_overview.pdf"
+  to = "/de-de/impraegniertechnologie/impraegnieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/karriere/stellenangebote/npag/2/"
+  to = "/de-de/karriere/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/dosieren/dosiertechnik/"
+  to = "/de-de/dosiertechnik"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-dosiermaschinen/de_B100_machine_flyer.pdf"
+  to = "/de-de/dosiertechnik/dosieranlagen/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/dosieren/standard-materialaufbereitungssysteme/de_PPS_machine_flyer.pdf"
+  to = "/de-de/dosieranlagen/materialaufbereitung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/fileadmin/media/pdf/unternehmen/karriere/transparency-information-obligations-applicants.pdf"
+  to = "/de-de/datenschutzerklaerung/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/karriere/stellenangebote/npag/1/"
+  to = "/de-de/karriere/jobfinder/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/index.php?id=140&L=3"
+  to = "/"
+  status = 301 
+  force = true 
+ 
+[[redirects]] 
+  from = "/impraegnieren/impraegniertechnologie/?k4l0nk&cHash=04be45a082d2282219caaafbd9efd490"
+  to = "/de-de/impraegniertechnologie/"
+  status = 301 
+  force = true 
+  
+[[redirects]] 
+  from = "https://karriere.bdtronic.de/"
+  to = "https://www.bdtronic.com/de-de/karriere/"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "https://career.bdtronic.com/"
+  to = "https://www.bdtronic.com/en-en/career/"
+  status = 301 
+  force = true 
+  
+ [[redirects]] 
+  from = "https://ausbildung.bdtronic.de/"
+  to = "https://www.bdtronic.com/de-de/karriere/schueler-studierende/"
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder/"
+  to = "https://jobs.bdtronic.de/"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-applikationsingenieur2/"
+  to = "https://jobs.bdtronic.de/o/applikationsingenieur-im-technology-center-geschaftsbereich-dosieren-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/controller/"
+  to = "https://jobs.bdtronic.de/o/controller-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-elektroniker/"
+  to = "https://jobs.bdtronic.de/o/elektroniker-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-entwicklungsingenieur/"
+  to = "https://jobs.bdtronic.de/o/entwicklungsingenieur-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/entwicklungsingenieur-verfahrenstechnik/"
+  to = "https://jobs.bdtronic.de/o/entwicklungsingenieur-verfahrenstechnik"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-fachkraft-fur-lagerlogistik1/"
+  to = "https://jobs.bdtronic.de/o/fachkraft-fur-lagerlogistik-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-hr-manager/"
+  to = "https://jobs.bdtronic.de/o/hr-manager-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/juniorprojektleiter1/"
+  to = "https://jobs.bdtronic.de/o/junior-projektleiter-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-konstruktionsleiter-impragnieren-im-bereich-e-mobilitat/"
+  to = "https://jobs.bdtronic.de/o/konstruktionsleiter-impragnieren-im-bereich-e-mobilitat-gn-2"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/konstrukteur-entwicklung/"
+  to = "https://jobs.bdtronic.de/o/konstrukteur-entwicklung-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-labormitarbeiter-entwicklung/"
+  to = "https://jobs.bdtronic.de/o/labormitarbeiter-entwicklung-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-mechaniker/"
+  to = "https://jobs.bdtronic.de/o/mechaniker-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/mechanischer-konstrukteur/"
+  to = "https://jobs.bdtronic.de/o/mechanischer-konstrukteur-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-mechatroniker/"
+  to = "https://jobs.bdtronic.de/o/mechatroniker-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-mitarbeiter-ersatzteilkalkulation--kalkulator/"
+  to = "https://jobs.bdtronic.de/o/mitarbeiter-ersatzteilkalkulation-kalkulator-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-produktmanager-plasma/"
+  to = "https://jobs.bdtronic.de/o/produktmanager-plasma-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/kalkulator/"
+  to = "https://jobs.bdtronic.de/o/produkt-projektkalkulator-im-maschinenbau-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-produktionssupportlagerhelfe/"
+  to = "https://jobs.bdtronic.de/o/produktionssupport-lagerhelfer"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-projektleiter/"
+  to = "https://jobs.bdtronic.de/o/projektleiter-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/sachbearbeiter-zoll-und-exportkontrolle2/"
+  to = "https://jobs.bdtronic.de/o/sachbearbeiter-zoll-und-exportkontrolle-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/sales-manager-dach-dispensing/"
+  to = "https://jobs.bdtronic.de/o/sales-manager-gn-dach-business-unit-dispensing"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-servicetechniker/"
+  to = "https://jobs.bdtronic.de/o/servicetechniker-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/spsprogrammierer/"
+  to = "https://jobs.bdtronic.de/o/sps-programmierer"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-technischer-redakteur/"
+  to = "https://jobs.bdtronic.de/o/technischer-redakteur-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-technischer-leiter-bu-impragnieren/"
+  to = "https://jobs.bdtronic.de/o/technischer-leiter-bu-impragnieren-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-verlademeister/"
+  to = "https://jobs.bdtronic.de/o/verlademeister-gn"
+  status = 301 
+  force = true 
+
+[[redirects]] 
+  from = "/de-de/karriere/jobfinder-vertriebssachbearbeiter/"
+  to = "https://jobs.bdtronic.de/o/vertriebssachbearbeiter-gn"
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/en-en/career/jobfinder/"
+  to = "https://jobs.bdtronic.de/l/en/"
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/en-en/career/electrical-designer/"
+  to = "https://jobs.bdtronic.de/l/en/o/elektrokonstrukteur-gn"
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/en-en/career/jobfinder-development-engineer/"
+  to = "https://jobs.bdtronic.de/l/en/o/entwicklungsingenieur-gn"
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/en-en/career/junior-project-manager/"
+  to = "https://jobs.bdtronic.de/l/en/o/junior-projektleiter-gn"
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/en-en/career/mechanical-designer/"
+  to = "https://jobs.bdtronic.de/l/en/o/mechanischer-konstrukteur-gn"
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/en-en/career/jobfinder/project/manager/"
+  to = "https://jobs.bdtronic.de/l/en/o/projektleiter-gn"
+  status = 301 
+  force = true
+
+[[redirects]] 
+  from = "/en-en/career/jobfinder-service-technician/"
+  to = "https://jobs.bdtronic.de/l/en/o/servicetechniker-gn"
+  status = 301 
+  force = true
+  
+[[redirects]] 
+  from = "/en-en/career/software-developer/"
+  to = "https://jobs.bdtronic.de/l/en/o/softwareentwickler-im-service-gn"
+  status = 301 
+  force = true

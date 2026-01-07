@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'UniversLTW01-55Roman';
+    src: url('UniversLTW01-55Roman.eot');
+    src: url('UniversLTW01-55Roman.eot?#iefix') format('embedded-opentype'),
+        url('UniversLTW01-55Roman.woff2') format('woff2'),
+        url('UniversLTW01-55Roman.woff') format('woff'),
+        url('UniversLTW01-55Roman.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'UniversLTW01-55Oblique';
+    src: url('UniversLTW01-55Oblique.eot');
+    src: url('UniversLTW01-55Oblique.eot?#iefix') format('embedded-opentype'),
+        url('UniversLTW01-55Oblique.woff2') format('woff2'),
+        url('UniversLTW01-55Oblique.woff') format('woff'),
+        url('UniversLTW01-55Oblique.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'UniversLTW01-65Bold';
+    src: url('UniversLTW01-65Bold.eot');
+    src: url('UniversLTW01-65Bold.eot?#iefix') format('embedded-opentype'),
+        url('UniversLTW01-65Bold.woff2') format('woff2'),
+        url('UniversLTW01-65Bold.woff') format('woff'),
+        url('UniversLTW01-65Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
