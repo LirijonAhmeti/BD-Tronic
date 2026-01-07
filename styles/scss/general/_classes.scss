@@ -1,0 +1,310 @@
+.base-button {
+  display: inline-block;
+  //   height: 45px;
+  padding: 0 25px;
+  color: $dark_grey_third;
+  font-size: 17px;
+  transition: all 0.4s;
+  cursor: pointer;
+  @include max-mq(640px) {
+    line-height: 1.5;
+  }
+  &:hover {
+    background-color: $grey_light;
+  }
+  &:disabled {
+    color: $grey_light;
+    background-color: $grey_light_fourth;
+  }
+  &[type="checkbox"],
+  &[type="radio"] {
+    padding: 0 !important;
+    &:checked {
+      border: 1px solid #000;
+    }
+  }
+}
+.link-button {
+  @extend .base-button;
+  padding: 15px 25px 13px;
+  line-height: 1;
+
+  color: $turqoise;
+  background-color: $button_grey;
+  @include max-mq(640px) {
+    line-height: 1.5;
+  }
+  &.white {
+    background-color: $white;
+    &:hover {
+      background-color: $turqoise;
+      color: $white;
+    }
+  }
+}
+.link-turqoise {
+  &:hover {
+    color: $dark_grey_third;
+  }
+}
+.link-dark {
+  &:hover {
+    color: $dark_turqoise;
+  }
+}
+.base-input {
+  @extend .base-button;
+  background-color: $button_grey;
+  color: $dark_grey_third;
+  ::placeholder {
+    /* Chrome, Firefox, Opera, Safari 10.1+ */
+    color: $border_grey;
+    opacity: 1; /* Firefox */
+  }
+
+  :-ms-input-placeholder {
+    /* Internet Explorer 10-11 */
+    color: $border_grey;
+  }
+
+  ::-ms-input-placeholder {
+    /* Microsoft Edge */
+    color: $border_grey;
+  }
+  &:focus {
+    outline: none;
+  }
+  &:hover {
+    background-color: $button_grey;
+  }
+  &:disabled {
+    background-color: $grey_light_fourth;
+  }
+}
+select {
+  //   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill=none viewBox=0 0 20 20%3e%3cpath stroke=%236b7280 stroke-linecap=round stroke-linejoin=round stroke-width=1.5 d=M6 8l4 4 4-4/%3e%3c/svg%3e");
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.5rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  padding-right: 2.5rem;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #fff;
+  border-color: #6b7280;
+  border-width: 1px;
+  border-radius: 0px;
+  padding-top: 0.5rem;
+  padding-right: 0.75rem;
+  padding-bottom: 0.5rem;
+  padding-left: 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+input:disabled::placeholder {
+  /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: transparent;
+  opacity: 0; /* Firefox */
+}
+
+input:disabled:-ms-input-placeholder {
+  /* Internet Explorer 10-11 */
+  color: transparent;
+}
+
+input:disabled::-ms-input-placeholder {
+  /* Microsoft Edge */
+  color: transparent;
+}
+
+.input-checkbox {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-right: 17px;
+  background-color: $button_grey;
+  &:focus {
+    border: 1px solid $dark_grey_third;
+  }
+}
+
+input[type="radio"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: $button_grey;
+  border-radius: 50%;
+}
+
+.base-arrow {
+  width: 45px;
+  height: 45px;
+  padding: 0 !important;
+  display: inline-block;
+  line-height: 45px;
+  text-align: center;
+}
+
+.success {
+  border: 1px solid $success;
+}
+
+.error {
+  border: 1px solid $error;
+}
+
+.disabled {
+  color: $grey_light;
+}
+
+.base-style-text {
+  padding: 15px 0;
+  font-size: 18px;
+}
+.style-text {
+  color: $dark_grey_third;
+  font-size: 18px;
+  line-height: 1.4;
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin-top: 0;
+    margin-bottom: 40px;
+    color: $dark_grey_third;
+    line-height: 1.2;
+    font-weight: normal;
+    @include max-mq(1024px) {
+      margin-bottom: 20px;
+    }
+  }
+  h1 {
+    font-size: 45px;
+  }
+  p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: $dark_grey_third;
+    line-height: 1.4;
+    @include max-mq(1024px) {
+      margin-bottom: 20px;
+    }
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+.tagline {
+  font-size: 16px;
+  line-height: 1.5;
+  color: $orange;
+  text-transform: uppercase;
+  width: 100%;
+  display: block;
+  margin-bottom: 25px !important;
+}
+.CookieDeclaration {
+  display: none;
+}
+body .usercentrices-wrapper {
+  h1,
+  h2,
+  h3 {
+    margin: 1.3em 0 0.5em;
+    line-height: 1.3;
+  }
+  h3 {
+    margin-top: 1em;
+    line-height: 1.3;
+  }
+  h4,
+  h5,
+  h6 {
+    margin: 1em 0 0.5em;
+    line-height: 1.3;
+  }
+  p {
+    margin-bottom: 0.7em;
+  }
+  .uc-embed {
+    margin-top: 20px;
+  }
+  label {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin: 0;
+    }
+    &.uc-optInCheckboxWithLabel {
+      margin-top: 30px;
+    }
+  }
+
+  input[type="checkbox"] {
+    display: none;
+    & + label {
+      cursor: pointer;
+      position: relative;
+      display: inline-block;
+      padding-left: 40px !important;
+
+      margin-left: 0 !important;
+      &:before {
+        content: "";
+        position: absolute;
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        background-color: $grey_light;
+        left: 0;
+        top: 10px;
+      }
+      &::after {
+        content: "" !important;
+        position: absolute;
+        display: inline-block;
+        width: 15px;
+        height: 10px;
+        border: 3px solid $yellow;
+        left: 2px;
+        top: 13px;
+        border-top: none;
+        border-right: none;
+        transform: rotate(-45deg);
+        display: block !important;
+        opacity: 0;
+      }
+    }
+    &:checked {
+      & + label {
+        &::after {
+          opacity: 1;
+        }
+      }
+    }
+  }
+}
+.addition-contact-link {
+  padding-top: 15px;
+  color: $white;
+  &:last-child {
+    padding-bottom: 15px;
+  }
+  a {
+    display: inline-block;
+    color: $white;
+    &:hover {
+      color: $orange;
+    }
+  }
+}

@@ -1,0 +1,85 @@
+.video-full {
+  max-width: 864px;
+  width: 100%;
+
+  @media (max-width: 1279px) {
+    max-width: 100%;
+  }
+
+  .video-yt-wrapper {
+    padding-top: 57.76%;
+  }
+}
+
+.video-nav {
+  max-width: 274px;
+  width: 100%;
+  display: flex;
+  @media (max-width: 1279px) {
+    max-width: 100%;
+
+    .slick-list {
+      margin-right: -15px !important;
+      margin-left: -15px !important;
+    }
+    .slick-slide {
+      padding-right: 15px;
+      padding-left: 15px;
+
+      &.slick-current {
+        img {
+          border: 2px solid $turqoise;
+          // margin-right: 15px;
+          // margin-left: 15px;
+        }
+      }
+      > div {
+        margin-bottom: 0 !important;
+      }
+    }
+  }
+  &.less-slides {
+    .slick-track {
+      height: 100% !important;
+    }
+  }
+  .slick-list {
+    padding: 0 !important;
+  }
+
+  .slick-slide {
+    &.slick-current {
+      img {
+        border: 4px solid $turqoise;
+      }
+    }
+
+    > div {
+      position: relative;
+      padding-top: 55.85%;
+      overflow: hidden;
+      line-height: 1;
+      height: 0;
+      margin-bottom: 20px;
+      img {
+        position: absolute;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+}
+
+.slick-vertical {
+  .slick-slide {
+    border: none !important;
+  }
+}
+
+.gradient {
+  background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+  height: 116px;
+  transform: rotate(-180deg);
+}

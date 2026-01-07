@@ -1,0 +1,494 @@
+// main buttons
+button {
+  @extend .base-button !optional;
+  background-color: $button_grey;
+  span {
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+  .icon-left {
+    padding-right: 10px;
+  }
+  .icon-right {
+    padding-left: 10px;
+  }
+}
+// base buttons and arrows
+.base {
+  @extend .base-button !optional;
+  background-color: $grey_light_fifth;
+  border: 1px solid $border_grey;
+}
+// links
+a {
+  color: $turqoise;
+  span {
+    svg {
+      // width: 11px !important;
+      // height: 9px !important;
+      &.orange {
+        color: $orange;
+      }
+      &.turqoise {
+        color: $turqoise;
+      }
+    }
+    &:first-child {
+      padding-left: 8px;
+    }
+  }
+  &.link-arrow {
+    display: block;
+    position: relative;
+    span {
+      position: absolute;
+      bottom: 2px;
+    }
+  }
+}
+
+svg {
+  display: inline-block;
+}
+
+.footer .social-links {
+  span {
+    color: $dark_grey_third;
+    &:not(:last-child) {
+      padding-right: 44px;
+    }
+
+    &.social-icon-Twitter {
+      svg {
+        width: 21px !important;
+        height: 16px !important;
+      }
+    }
+    &.social-icon-Linkedin {
+      svg {
+        width: 19px !important;
+        height: 18px !important;
+      }
+    }
+    &.social-icon-Facebook {
+      svg {
+        width: 12px !important;
+        height: 25px !important;
+      }
+    }
+    &.social-icon-Youtube {
+      svg {
+        width: 21px !important;
+        height: 25px !important;
+      }
+    }
+    &.social-icon-Instagram {
+      svg {
+        width: 21px !important;
+        height: 25px !important;
+      }
+    }
+  }
+}
+
+// arrows
+.chevron {
+  @extend .base-arrow !optional;
+  background-color: $button_grey;
+  color: $dark_grey_third;
+  svg {
+    width: 11px !important;
+    height: 20px;
+  }
+}
+
+//plus
+.plus {
+  @extend .base-arrow !optional;
+  background-color: $button_grey;
+  color: $dark_grey_third;
+  border-radius: 50%;
+  svg {
+    width: 14px !important;
+    height: 14px;
+  }
+}
+
+// base chevron and plus
+.base-arrows {
+  background-color: #ffffff;
+  border: 1px solid #9a9ea2;
+}
+
+.arrow-up {
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  svg {
+    width: 34px !important;
+    height: 17px;
+  }
+}
+
+// base input fields
+input {
+  @extend .base-input !optional;;
+}
+
+.input-with-icon {
+  position: relative;
+  span {
+    position: absolute;
+    top: 15px;
+    left: 25px;
+    svg {
+      color: $dark_grey_third;
+    }
+  }
+
+  ::placeholder {
+    padding-left: 30px;
+  }
+  ::placeholder {
+    /* Chrome, Firefox, Opera, Safari 10.1+ */
+    padding-left: 30px;
+    opacity: 1; /* Firefox */
+  }
+
+  :-ms-input-placeholder {
+    /* Internet Explorer 10-11 */
+    padding-left: 30px;
+  }
+
+  ::-ms-input-placeholder {
+    /* Microsoft Edge */
+    padding-left: 30px;
+  }
+}
+
+// fix it - doesn't working
+.input-with-icon:disabled {
+  span {
+    svg {
+      color: $grey;
+    }
+  }
+}
+
+.checkbox,
+.radio {
+  position: relative;
+  display: grid;
+  grid-template-columns: min-content auto;
+  grid-gap: 0.5em;
+  padding: 15px 0;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+input[type="checkbox"] {
+  @extend .input-checkbox !optional;
+}
+
+input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  &:focus {
+    border: 1px solid $dark_grey_third;
+  }
+}
+.checkmark {
+  position: absolute;
+  top: 13px;
+  left: 3px;
+
+  svg {
+    width: 14px;
+    height: 10px;
+    margin-right: 23px;
+    transition: transform 0.1s ease-in 25ms;
+    transform: scale(0);
+    transform-origin: center center;
+  }
+}
+
+.circle {
+  position: absolute;
+  top: 13px;
+  left: 3px;
+
+  svg {
+    width: 14px;
+    height: 10px;
+    margin-right: 23px;
+    transition: transform 0.1s ease-in 25ms;
+    transform: scale(0);
+    transform-origin: center center;
+  }
+}
+
+input[type="checkbox"]:not(:checked) + .checkmark svg {
+  transform: scale(0);
+}
+
+input[type="checkbox"]:checked + .checkmark svg {
+  transform: scale(1);
+}
+
+// input[type="radio"]:not(:checked) + .circle svg {
+//   transform: scale(0);
+// }
+
+// fix it - doesn't working
+input[type="radio"]:checked + .circle svg {
+  transform: scale(1);
+}
+
+select {
+  height: 45px;
+  width: 100% !important;
+  &:focus,
+  &:active {
+    outline: none;
+  }
+}
+input[type="file"] {
+  padding: 0;
+  background-color: transparent;
+  color: $white;
+}
+body form.hs-form {
+  //   fieldset.form-columns-2 .hs-form-field {
+  //     float: none;
+  //     width: 100%;
+  //     margin-bottom: 15px;
+  //     &:last-child {
+  //       margin-bottom: 0;
+  //     }
+  //   }
+  fieldset.form-columns-2 {
+    @media screen and (min-width: 1025px) {
+      display: flex;
+    }
+    flex-direction: row;
+    justify-content: space-between;
+    > div {
+      margin-top: 15px;
+      &:first-child {
+        margin-top: 0;
+      }
+      @media screen and (min-width: 1025px) {
+        width: calc(50% - 7px);
+        margin-top: 0;
+      }
+    }
+  }
+  .hs_recaptcha {
+    margin: 15px 0;
+  }
+  label {
+    color: $white !important;
+    padding-bottom: 5px !important;
+    display: inline-block;
+    span {
+      color: $white !important;
+    }
+  }
+  legend {
+    padding-bottom: 5px !important;
+    font-size: 0.8em;
+    color: $white !important;
+  }
+  .hs-richtext {
+    @extend .style-text !optional;;
+    color: $white !important;
+    font-size: 14px;
+    line-height: 1.5;
+    p {
+      color: $white !important;
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 10px !important;
+    }
+    a {
+      color: $yellow !important;
+      &:hover {
+        color: $white !important;
+      }
+    }
+  }
+  .inputs-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: $white !important;
+    font-size: 14px;
+    line-height: 1.5 !important;
+    a {
+      color: $yellow !important;
+      &:hover {
+        color: $white !important;
+      }
+    }
+    p {
+      color: $white !important;
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 10px !important;
+    }
+    span {
+      color: $white !important;
+      font-size: 14px;
+    }
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="url"],
+  input[type="password"],
+  input[type="search"],
+  input[type="number"],
+  input[type="tel"],
+  input[type="range"],
+  input[type="date"],
+  input[type="month"],
+  input[type="week"],
+  input[type="time"],
+  input[type="datetime"],
+  input[type="datetime-local"],
+  input[type="color"],
+  textarea {
+    height: 45px;
+    width: 100% !important;
+    @extend .base-input !optional;
+    background-color: $button_grey;
+    color: $dark_grey_third;
+    line-height: 1.2 !important;
+    ::placeholder {
+      /* Chrome, Firefox, Opera, Safari 10.1+ */
+      color: $border_grey;
+      opacity: 1; /* Firefox */
+      line-height: 1.2 !important;
+    }
+
+    :-ms-input-placeholder {
+      /* Internet Explorer 10-11 */
+      color: $border_grey;
+      line-height: 1.2 !important;
+    }
+
+    ::-ms-input-placeholder {
+      /* Microsoft Edge */
+      color: $border_grey;
+      line-height: 1.2 !important;
+    }
+    &:focus {
+      outline: none;
+    }
+    &:hover {
+      background-color: $button_grey;
+    }
+    &:disabled {
+      background-color: $grey_light_fourth;
+    }
+  }
+  textarea {
+    height: 200px;
+    padding-top: 15px;
+  }
+  select {
+    height: 45px;
+    width: 100% !important;
+  }
+  fieldset {
+    margin-bottom: 15px !important;
+    max-width: 100% !important;
+  }
+  button,
+  input[type="submit"] {
+    @extend .base-button !optional;
+    background-color: $yellow;
+    height: 45px;
+    color: $white;
+    &:hover {
+      background-color: $turqoise;
+    }
+  }
+  .hs-form-booleancheckbox-display {
+    cursor: pointer;
+    position: relative;
+    z-index: 90;
+    display: block;
+    input {
+      display: none;
+    }
+    input:checked + span::after {
+      opacity: 1 !important;
+    }
+    > span {
+      padding-left: 40px !important;
+      position: relative;
+      display: block;
+      margin-left: 0 !important;
+      &:before {
+        content: "";
+        position: absolute;
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        background-color: $white;
+        left: 0;
+        top: 5px;
+      }
+      &::after {
+        content: "" !important;
+        position: absolute;
+        display: inline-block;
+        width: 15px;
+        height: 10px;
+        border: 3px solid $yellow;
+        left: 2px;
+        top: 8px;
+        border-top: none;
+        border-right: none;
+        transform: rotate(-45deg);
+        display: block !important;
+        opacity: 0;
+      }
+    }
+  }
+}
+body {
+  .service-popup-wrapper.bg-turqoise_light {
+    label {
+      color: $dark_turqoise !important;
+      span {
+        color: $dark_turqoise !important;
+      }
+    }
+    .hs-richtext {
+      color: $dark_turqoise !important;
+      p {
+        color: $dark_turqoise !important;
+      }
+    }
+    .inputs-list {
+      color: $dark_turqoise !important;
+      a {
+        color: $dark_turqoise !important;
+        &:hover {
+          color: $dark_turqoise !important;
+        }
+      }
+      p {
+        color: $dark_turqoise !important;
+      }
+      span {
+        color: $dark_turqoise !important;
+      }
+    }
+  }
+}

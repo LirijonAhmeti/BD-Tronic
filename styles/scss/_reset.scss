@@ -1,0 +1,345 @@
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+img {
+  max-width: 100%;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+// End Reset css
+/*==========  Mobile First Method  ==========*/
+
+/* Custom, iPhone Retina */
+*,
+html {
+  /* -webkit-font-smoothing: antialiased; */
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+}
+::selection {
+  background: #fff7c7; /* WebKit/Blink Browsers */
+}
+::-moz-selection {
+  background: #fff7c7; /* Gecko Browsers */
+}
+hr {
+  border-top-width: 1px;
+  border-color: inherit;
+  border-style: solid;
+  margin: 1em 0;
+}
+body {
+  //   font-family: "Roboto", sans-serif;
+  font-family: $primary-font;
+  letter-spacing: 0;
+}
+
+button:focus {
+  outline: 0;
+}
+
+.auto-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(var(--auto-grid-min-size), 1fr)
+  );
+  grid-gap: 2rem;
+  max-width: inherit;
+}
+
+.container {
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1220px;
+}
+.medium-container {
+  @extend .container;
+  max-width: 1300px;
+}
+.big-container {
+  @extend .container;
+  max-width: 1475px;
+}
+a {
+  text-decoration: none;
+  background-repeat: repeat-x;
+  background-size: 0.125rem 0.125rem;
+  background-position: 0 1.4375rem;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  //   font-family: "Roboto", sans-serif;
+  font-family: $primary-font;
+//   word-wrap: break-word;
+  margin: 0 0 40px;
+  line-height: 1.5;
+  font-weight: normal;
+  color: $dark_grey_third;
+  //   hyphens: auto;
+
+  @include max-mq(1024px) {
+    margin-bottom: 20px;
+  }
+}
+
+h1 {
+  font-size: 55pt;
+  line-height: 1.2em;
+  @include max-mq($lg) {
+    font-size: 45px;
+  }
+  @include max-mq($md) {
+    font-size: 40px;
+  }
+}
+
+h2 {
+  font-size: 36px;
+  line-height: 1.2;
+  @include max-mq($md) {
+    font-size: 24px;
+    line-height: 1.5em;
+  }
+}
+
+h3 {
+  font-size: 30px;
+  line-height: 2.6875rem;
+}
+
+h4 {
+  line-height: 2rem;
+  font-size: 26px;
+}
+
+h5 {
+  line-height: 2.25rem;
+  font-size: 1.5rem;
+}
+
+h6 {
+  line-height: 1.875rem;
+  font-size: 1.25rem;
+  margin-bottom: 0;
+}
+
+p {
+  line-height: 1.6rem;
+  font-size: 18px;
+  color: $dark_grey_third;
+  text-align: left;
+}
+
+span {
+  color: $dark_grey_third;
+}
+
+pre {
+  white-space: pre-wrap; /* css-3 */
+  white-space: -moz-pre-wrap; /* Mozilla, since 1999 */
+  white-space: -pre-wrap; /* Opera 4-6 */
+  white-space: -o-pre-wrap; /* Opera 7 */
+  word-wrap: break-word; /* Internet Explorer 5.5+ */
+}
+
+ol,
+ul {
+  margin: 20px 0 20px 30px;
+}
+
+ol,
+ul li {
+  margin-bottom: 8px;
+}
+
+ul {
+  list-style: disc;
+}
+
+ol {
+  list-style: decimal;
+}
+
+ul li:not(:last-child),
+ol li:not(:last-child) {
+  margin-bottom: 20px;
+  @include max-mq(640px) {
+    margin-bottom: 10px;
+  }
+}
+
+strong {
+  font-weight: bold;
+}
+
+em {
+  font-style: italic;
+}
+
+u {
+  text-decoration: underline;
+}
+
+hr {
+  width: 204px;
+  border: 1px solid $border_grey;
+}
+
+.video-holder {
+  position: relative;
+  padding-top: 56.25%;
+  * {
+    position: static;
+  }
+  iframe {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+.active-pagination {
+  background-color: rgba(#00505c, 0.3);
+}
+body .nuxt-progress {
+   display: none !important;
+}
